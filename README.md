@@ -119,7 +119,7 @@ PoisonX.exe --poison-pid 1234 --log-level 3 --write-log C:\Temp\poisonx.log
 | Visual Studio | 2019 or later |
 | Platform Toolset | v143 (or later) |
 | C++ Standard | C++14 |
-| Target Platforms | x64, ARM64 |
+| Target Platforms | x64 |
 
 Open `PoisinX\PoisinX.vcxproj` in Visual Studio and build in **Release** configuration.
 
